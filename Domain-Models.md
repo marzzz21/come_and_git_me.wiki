@@ -1,1 +1,1 @@
-![Rise-ER](https://s3.amazonaws.com/rise-app/img/Rise-ER.jpg)
+![Rise-ER](https://s3.amazonaws.com/rise-app/img/Rise-ER+(2).jpg)
